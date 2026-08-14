@@ -1,0 +1,6 @@
+from PySide6.QtCore import QSize
+from qfluentwidgets import TreeView
+
+class AutoSizingTreeView(TreeView):
+    def __init__(self, parent=None, minimumVisibleRows: int = 1, maximumVisibleRows: int = 10) -> None: ...
+    def sizeHint(self) -> QSize: ...

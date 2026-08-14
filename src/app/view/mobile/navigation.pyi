@@ -1,0 +1,23 @@
+from PySide6.QtWidgets import QWidget
+from _typeshed import Incomplete
+from qfluentwidgets import FluentIcon as FluentIcon
+
+NAV_BAR_HEIGHT: int
+NAV_ICON_SIZE: int
+
+class NavigationButton(QWidget):
+    clicked: Incomplete
+    iconWidget: Incomplete
+    label: Incomplete
+    vBoxLayout: Incomplete
+    def __init__(self, icon: FluentIcon, text: str, parent: QWidget | None = None) -> None: ...
+    def setSelected(self, isSelected: bool): ...
+    def mouseReleaseEvent(self, event) -> None: ...
+
+class BottomNavigationBar(QWidget):
+    currentChanged: Incomplete
+    hBoxLayout: Incomplete
+    def __init__(self, parent: QWidget | None = None) -> None: ...
+    def addItem(self, icon: FluentIcon, text: str) -> int: ...
+    def setCurrentIndex(self, index: int): ...
+    def paintEvent(self, event) -> None: ...

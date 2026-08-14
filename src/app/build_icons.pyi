@@ -1,0 +1,13 @@
+from _typeshed import Incomplete
+from pathlib import Path
+
+HERE: Incomplete
+STEMS: Incomplete
+ICO_SIZES: Incomplete
+ICNS_SIZES: Incomplete
+ICNS_NAMES: Incomplete
+
+def renderPng(svgPath: Path, size: int) -> bytes: ...
+def writeIco(pngBySize: dict[int, bytes], outPath: Path) -> None: ...
+def writeIcns(svgPath: Path, outPath: Path) -> None: ...
+def main() -> None: ...

@@ -1,0 +1,11 @@
+[project]
+name = "ghost-downloader-plugin-base"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pyside6-fluent-widgets>=1.11.2",
+]
+
+#[[tool.uv.index]]  # 中国镜像源，可选
+#url = "https://mirrors.aliyun.com/pypi/simple/"
+#default = true

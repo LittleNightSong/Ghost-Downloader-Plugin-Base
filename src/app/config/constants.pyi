@@ -1,0 +1,14 @@
+from _typeshed import Incomplete
+
+YEAR: int
+AUTHOR: str
+VERSION: str
+DESKTOP_ID: str
+DESKTOP_OBJECT_PATH: Incomplete
+LATEST_EXTENSION_VERSION: str
+AUTHOR_URL: str
+DONATE_URL: str
+FEEDBACK_URL: str
+FIREFOX_ADDONS_URL: str
+EDGE_ADDONS_URL: str
+CHROME_WEBSTORE_URL: str

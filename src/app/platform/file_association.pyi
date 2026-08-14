@@ -1,0 +1,3 @@
+from app.models.pack import FileType as FileType
+
+def register(fileTypes: list[FileType]) -> None: ...
